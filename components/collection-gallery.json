@@ -1,0 +1,956 @@
+{
+  "festival": [
+    {
+      "src": "/mayun/collections/festival/updated-01.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/festival/updated-02.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/festival/updated-03.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/festival/updated-04.webp",
+      "width": 1800,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/festival/updated-05.webp",
+      "width": 1643,
+      "height": 2200
+    }
+  ],
+  "cross-border": [
+    {
+      "src": "/mayun/collections/cross-border/updated-31.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-32.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-27.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-01.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-02.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-03.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-04.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-05.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-06.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-07.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-08.webp",
+      "width": 1800,
+      "height": 771
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-09.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-10.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-11.webp",
+      "width": 1800,
+      "height": 771
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-12.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-13.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-14.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-15.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-16.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-17.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-18.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-19.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-20.webp",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-21.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-22.webp",
+      "width": 1800,
+      "height": 1208
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-23.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-24.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-25.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-26.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-28.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-29.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/cross-border/updated-30.webp",
+      "width": 1650,
+      "height": 2200
+    }
+  ],
+  "gift": [
+    {
+      "src": "/mayun/collections/gift/updated-01.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-02.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-03.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/gift/updated-04.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-05.webp",
+      "width": 1467,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-06.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-07.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-08.webp",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "src": "/mayun/collections/gift/updated-09.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/gift/updated-10.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-11.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-12.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-13.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-14.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-15.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-16.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/gift/updated-17.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-18.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-19.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-20.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-21.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/gift/updated-22.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/gift/updated-23.webp",
+      "width": 1800,
+      "height": 1350
+    },
+    {
+      "src": "/mayun/collections/gift/updated-24.webp",
+      "width": 1800,
+      "height": 1214
+    },
+    {
+      "src": "/mayun/collections/gift/updated-25.webp",
+      "width": 1654,
+      "height": 730
+    },
+    {
+      "src": "/mayun/collections/gift/updated-26.webp",
+      "width": 1611,
+      "height": 693
+    },
+    {
+      "src": "/mayun/collections/gift/updated-27.webp",
+      "width": 1586,
+      "height": 706
+    },
+    {
+      "src": "/mayun/collections/gift/updated-28.webp",
+      "width": 1570,
+      "height": 682
+    },
+    {
+      "src": "/mayun/collections/gift/updated-29.webp",
+      "width": 1419,
+      "height": 769
+    }
+  ],
+  "food": [
+    {
+      "src": "/mayun/collections/food/updated-01.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/food/updated-02.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-03.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-04.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-05.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/food/updated-06.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-07.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-08.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-09.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-10.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-11.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-12.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/food/updated-13.webp",
+      "width": 1650,
+      "height": 2200
+    }
+  ],
+  "beverage": [
+    {
+      "src": "/mayun/collections/beverage/updated-01.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-02.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-03.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-04.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-05.webp",
+      "width": 1643,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-06.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-07.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-08.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-09.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-10.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-11.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-12.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-13.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-14.webp",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-15.webp",
+      "width": 896,
+      "height": 1200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-16.webp",
+      "width": 1650,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/beverage/updated-17.webp",
+      "width": 1650,
+      "height": 2200
+    }
+  ],
+  "ecommerce": [
+    {
+      "src": "/mayun/collections/ecommerce/updated-01.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-02.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-03.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-04.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-05.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-06.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-07.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-08.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-09.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-10.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-11.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-12.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-13.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-14.webp",
+      "width": 1800,
+      "height": 2077
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-15.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-16.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-17.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-18.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-19.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-20.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-21.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-22.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-23.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-24.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-25.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-26.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-27.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-28.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-29.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-30.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-31.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-32.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-33.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-34.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-35.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-36.webp",
+      "width": 1800,
+      "height": 1534
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-37.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-38.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-39.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-40.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-41.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-42.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-43.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-44.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-45.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-46.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-47.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-48.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-49.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-50.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-51.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-52.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-53.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-54.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-55.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ecommerce/updated-56.webp",
+      "width": 1800,
+      "height": 1800
+    }
+  ],
+  "3d-character": [
+    {
+      "src": "/mayun/collections/3d-character/updated-01.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-08.webp",
+      "width": 1452,
+      "height": 2200,
+      "fullWidth": true
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-02.webp",
+      "width": 1081,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-03.webp",
+      "width": 1081,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-04.webp",
+      "width": 1081,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-05.webp",
+      "width": 1081,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-06.webp",
+      "width": 1800,
+      "height": 285
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-07.webp",
+      "width": 1195,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-09.webp",
+      "width": 1322,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-10.webp",
+      "width": 1800,
+      "height": 285
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-11.webp",
+      "width": 1322,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-12.webp",
+      "width": 1322,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-13.webp",
+      "width": 1322,
+      "height": 2200
+    },
+    {
+      "src": "/mayun/collections/3d-character/updated-14.webp",
+      "width": 1800,
+      "height": 668
+    }
+  ],
+  "aigc": [
+    {
+      "src": "/mayun/collections/aigc/updated-01.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-02.webp",
+      "width": 1800,
+      "height": 1005
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-03.webp",
+      "width": 1800,
+      "height": 1013
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-04.webp",
+      "width": 1800,
+      "height": 1005
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-05.webp",
+      "width": 1800,
+      "height": 1005
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-06.webp",
+      "width": 1800,
+      "height": 1005
+    },
+    {
+      "src": "/mayun/collections/aigc/updated-07.webp",
+      "width": 1800,
+      "height": 1005
+    }
+  ],
+  "ai-character": [
+    {
+      "src": "/mayun/collections/ai-character/updated-01.webp",
+      "width": 1800,
+      "height": 1768
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-02.webp",
+      "width": 566,
+      "height": 901
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-03.webp",
+      "width": 757,
+      "height": 764
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-04.webp",
+      "width": 579,
+      "height": 844
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-05.webp",
+      "width": 556,
+      "height": 830
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-06.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-07.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-08.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-09.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-10.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-11.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-12.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-13.webp",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "src": "/mayun/collections/ai-character/updated-14.webp",
+      "width": 1800,
+      "height": 1800
+    }
+  ]
+}
